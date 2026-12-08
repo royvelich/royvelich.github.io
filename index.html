@@ -14,8 +14,8 @@
   <meta property="og:image" content="https://royvelich.github.io/assets/roy-velich.jpg">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=icon-only-profiles">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=autoplay-previews">
+  <script src="script.js?v=autoplay-previews" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,11 +73,10 @@
         <article class="publication" id="gtm">
           <div class="publication-visual video-visual">
             <a href="https://generate-track-match.github.io/" tabindex="-1" aria-hidden="true">
-              <video class="research-video" muted loop playsinline preload="none" poster="assets/gtm.webp" width="2448" height="988" aria-label="Shape correspondences recovered through generated video transitions">
-                <source data-src="assets/gtm.mp4" type="video/mp4">
+              <video class="research-video" autoplay muted loop playsinline preload="metadata" poster="assets/gtm.webp" width="2448" height="988" aria-label="Shape correspondences recovered through generated video transitions">
+                <source src="assets/gtm.mp4" type="video/mp4">
               </video>
             </a>
-            <button class="motion-toggle" type="button" hidden aria-label="Play GTM preview">Play preview</button>
           </div>
           <div class="publication-copy">
             <h3><a href="https://generate-track-match.github.io/">Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation</a></h3>
