@@ -25,5 +25,6 @@ The biography is based on Roy's CV as updated on December 8, 2026. Publication l
 - Frame2Frame illustration: [project page](https://rotsteinnoam.github.io/Frame2Frame/).
 - Quadrangulation illustration: the authors' SIGGRAPH 2020 poster paper.
 - CV: Roy's current `cv2.tex` PDF export.
+- Profile logos: Simple Icons and Font Awesome; see [icon sources and licenses](assets/icons/README.md).
 
 Research figures and the portrait retain their respective authors' rights.
