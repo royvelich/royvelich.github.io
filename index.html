@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Roy Velich | Computer Vision &amp; Geometry</title>
+  <meta name="description" content="Roy Velich is a Ph.D. candidate at the Technion and an Applied Scientist Intern at Amazon Prime Video. Research in computer vision, geometry, and generative models.">
+  <link rel="canonical" href="https://royvelich.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Roy Velich">
+  <meta property="og:description" content="Computer vision, geometry, and generative models. Publications, research experience, and talks.">
+  <meta property="og:url" content="https://royvelich.github.io/">
+  <meta property="og:image" content="https://royvelich.github.io/assets/roy-velich.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Roy Velich",
+    "url": "https://royvelich.github.io/",
+    "image": "https://royvelich.github.io/assets/roy-velich.jpg",
+    "jobTitle": "Ph.D. Candidate in Computer Science",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Technion – Israel Institute of Technology"},
+    "sameAs": ["https://scholar.google.com/citations?user=JpJyjK4AAAAJ", "https://github.com/royvelich", "https://www.linkedin.com/in/roy-velich-33387644/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="wordmark" href="#about">Roy Velich</a>
+      <div class="nav-links">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#talks">Talks</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <h1 id="about-title">Roy Velich</h1>
+        <p class="subtitle">Computer vision · Geometry · Generative models</p>
+        <p>I’m a Ph.D. candidate in Computer Science at the <a href="https://www.technion.ac.il/en/">Technion – Israel Institute of Technology</a>, advised by <a href="https://ron.cs.technion.ac.il/">Prof. Ron Kimmel</a>. My research connects geometric deep learning, spectral geometry, and generative models, with applications in shape correspondence and image editing.</p>
+        <p>I’m currently an <strong>Applied Scientist Intern at Amazon Prime Video</strong>, working on novel-view image restoration using pixel-based generative models. Previously, I was a research intern at Lightricks and the Bosch Center for Artificial Intelligence.</p>
+        <p>I hold an M.Sc. in Applied Mathematics from the Technion and an M.Sc. in Computer Science from the University of Haifa, where I was advised by <a href="https://roipo.github.io/">Dr. Roi Poranne</a>.</p>
+        <div class="profile-links" aria-label="Profiles and CV">
+          <a href="mailto:royve@campus.technion.ac.il">Email</a>
+          <a href="https://scholar.google.com/citations?user=JpJyjK4AAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://github.com/royvelich">GitHub</a>
+          <a href="https://www.linkedin.com/in/roy-velich-33387644/">LinkedIn</a>
+          <a href="assets/Roy_Velich_CV.pdf">CV <span class="file-type">PDF</span></a>
+        </div>
+        <a class="email-address" href="mailto:royve@campus.technion.ac.il">royve@campus.technion.ac.il</a>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="assets/roy-velich.jpg" alt="Roy Velich" width="256" height="256" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publications-title">
+      <div class="section-heading">
+        <h2 id="publications-title">Publications</h2>
+        <a class="section-link" href="https://scholar.google.com/citations?user=JpJyjK4AAAAJ&amp;hl=en">Google Scholar</a>
+      </div>
+      <div class="publication-list">
+        <article class="publication" id="gtm">
+          <div class="publication-visual video-visual">
+            <a href="https://generate-track-match.github.io/" tabindex="-1" aria-hidden="true">
+              <video class="research-video" muted loop playsinline preload="none" poster="assets/gtm.webp" width="2448" height="988" aria-label="Shape correspondences recovered through generated video transitions">
+                <source data-src="assets/gtm.mp4" type="video/mp4">
+              </video>
+            </a>
+            <button class="motion-toggle" type="button" hidden aria-label="Play GTM preview">Play preview</button>
+          </div>
+          <div class="publication-copy">
+            <h3><a href="https://generate-track-match.github.io/">Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation</a></h3>
+            <p class="authors"><strong>Roy Velich</strong>, Gal Yona, Noam Rotstein, Daniel Cremers, Thomas Dagès, Hila Chefer, Ron Kimmel</p>
+            <p class="venue">arXiv preprint, 2026</p>
+            <p class="paper-summary">Finding 3D shape correspondences by generating videos, tracking points, and lifting matches back to 3D.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2612.05610">Paper</a><a href="https://generate-track-match.github.io/">Project</a><a href="https://github.com/royvelich/gtm">Code</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="single-matrix">
+          <a class="publication-visual" href="https://doi.org/10.1007/s10851-026-01355-0" tabindex="-1" aria-hidden="true"><img src="assets/single-matrix.webp" alt="Personalized image generation examples using SingLoRA" loading="lazy" width="1200" height="705"></a>
+          <div class="publication-copy">
+            <h3><a href="https://doi.org/10.1007/s10851-026-01355-0">Low-Rank Adaptation with a Single Matrix</a></h3>
+            <p class="authors">David Bensaïd, Noam Rotstein, <strong>Roy Velich</strong>, Daniel Bensaïd, Ron Kimmel</p>
+            <p class="venue">Journal of Mathematical Imaging and Vision, 68(6), article 78, 2026</p>
+            <p class="paper-summary">Parameter-efficient adaptation with a single trainable low-rank matrix. Journal extension of SingLoRA.</p>
+            <div class="paper-links"><a href="https://doi.org/10.1007/s10851-026-01355-0">Journal</a><a href="https://arxiv.org/abs/2507.05566">arXiv</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="eigenstructures">
+          <a class="publication-visual" href="https://arxiv.org/abs/2512.01103" tabindex="-1" aria-hidden="true"><img src="assets/eigenstructures.webp" alt="Overview of learning spectral eigenfunctions directly from unstructured point clouds" loading="lazy" width="1200" height="261"></a>
+          <div class="publication-copy">
+            <h3><a href="https://arxiv.org/abs/2512.01103">Learning Eigenstructures of Unstructured Data Manifolds</a></h3>
+            <p class="authors"><strong>Roy Velich</strong>, Arkadi Piven, David Bensaïd, Daniel Cremers, Thomas Dagès, Ron Kimmel</p>
+            <p class="venue">CVPR 2026 <span class="distinction">Oral</span></p>
+            <p class="paper-summary">Learning spectral bases directly from unstructured data, without constructing an operator or using a classical eigensolver.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2512.01103">Paper</a><a href="https://github.com/royvelich/learning-eigenstructures">Code</a><a href="https://cvpr.thecvf.com/virtual/2026/oral/40276">Presentation</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="singlora">
+          <a class="publication-visual" href="https://openreview.net/forum?id=xjksemsy11" tabindex="-1" aria-hidden="true"><img src="assets/singlora.webp" alt="Expressiveness comparison of single-matrix and two-matrix low-rank adaptation" loading="lazy" width="846" height="508"></a>
+          <div class="publication-copy">
+            <h3><a href="https://openreview.net/forum?id=xjksemsy11">SingLoRA: Low Rank Adaptation Using a Single Matrix</a></h3>
+            <p class="authors">David Bensaïd, Noam Rotstein, <strong>Roy Velich</strong>, Daniel Bensaïd, Ron Kimmel</p>
+            <p class="venue">2nd DeLTa Workshop at ICLR, 2026</p>
+            <p class="paper-summary">A single-matrix formulation for efficient fine-tuning of pretrained models.</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=xjksemsy11">Workshop</a><a href="https://arxiv.org/abs/2507.05566">Paper</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="neural-descriptors">
+          <a class="publication-visual" href="https://link.springer.com/chapter/10.1007/978-3-031-92369-2_17" tabindex="-1" aria-hidden="true"><img src="assets/neural-descriptors.webp" alt="Consistent learned local surface features across different 3D shapes" loading="lazy" width="1055" height="900"></a>
+          <div class="publication-copy">
+            <h3><a href="https://link.springer.com/chapter/10.1007/978-3-031-92369-2_17">Neural Descriptors: Self-supervised Learning of Robust Local Surface Descriptors Using Polynomial Patches</a></h3>
+            <p class="authors">Gal Yona, <strong>Roy Velich</strong>, Ehud Rivlin, Ron Kimmel</p>
+            <p class="venue">SSVM 2025</p>
+            <p class="paper-summary">Learning local geometric features that are robust to sampling changes and topological noise.</p>
+            <div class="paper-links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-92369-2_17">Paper</a><a href="https://arxiv.org/abs/2503.03907">arXiv</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="frame2frame">
+          <a class="publication-visual" href="https://rotsteinnoam.github.io/Frame2Frame/" tabindex="-1" aria-hidden="true"><img src="assets/frame2frame.webp" alt="Image edits produced through video generation" loading="lazy" width="1107" height="480"></a>
+          <div class="publication-copy">
+            <h3><a href="https://rotsteinnoam.github.io/Frame2Frame/">Pathways on the Image Manifold: Image Editing via Video Generation</a></h3>
+            <p class="authors">Noam Rotstein, Gal Yona, Daniel Silver, <strong>Roy Velich</strong>, David Bensaïd, Ron Kimmel</p>
+            <p class="venue">CVPR 2025</p>
+            <p class="paper-summary">Using video models to create continuous transitions from an original image to its desired edit.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2411.16819">Paper</a><a href="https://rotsteinnoam.github.io/Frame2Frame/">Project</a><a href="https://github.com/RotsteinNoam/Frame2Frame">Code</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="differential-invariants">
+          <a class="publication-visual" href="https://arxiv.org/abs/2303.03458" tabindex="-1" aria-hidden="true"><img src="assets/differential-invariants.webp" alt="Planar curves and their transformation-invariant signatures" loading="lazy" width="1200" height="600"></a>
+          <div class="publication-copy">
+            <h3><a href="https://arxiv.org/abs/2303.03458">Learning Differential Invariants of Planar Curves</a></h3>
+            <p class="authors"><strong>Roy Velich</strong>, Ron Kimmel</p>
+            <p class="venue">SSVM 2023</p>
+            <p class="paper-summary">Neural approximations of differential invariants that remain stable under transformations and sampling changes.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2303.03458">Paper</a><a href="https://link.springer.com/book/10.1007/978-3-031-31975-4">Proceedings</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="quadrangulation">
+          <a class="publication-visual" href="https://dl.acm.org/doi/10.1145/3388770.3407451" tabindex="-1" aria-hidden="true"><img src="assets/quadrangulation.webp" alt="Surface quadrangulation through smooth parametrization" loading="lazy" width="1016" height="334"></a>
+          <div class="publication-copy">
+            <h3><a href="https://dl.acm.org/doi/10.1145/3388770.3407451">Interactive and Smooth Parametrization-Based Quadrangulation</a></h3>
+            <p class="authors"><strong>Roy Velich</strong>, Roi Poranne</p>
+            <p class="venue">SIGGRAPH 2020 · Poster</p>
+            <p class="paper-summary">An interactive approach to quad-mesh generation through smooth optimization of surface parametrizations.</p>
+            <div class="paper-links"><a href="https://dl.acm.org/doi/10.1145/3388770.3407451">Paper</a><a href="https://youtu.be/1zP5KO8EwHQ">Demo</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
+      <div class="experience-list">
+        <article class="dated-entry">
+          <p class="date">May 2026 – Present</p>
+          <div><h3>Amazon Prime Video</h3><p class="entry-role">Applied Scientist Intern</p><p>Novel-view image restoration using pixel-based generative models.</p></div>
+        </article>
+        <article class="dated-entry">
+          <p class="date">Jun – Oct 2024</p>
+          <div><h3>Lightricks</h3><p class="entry-role">AI Research Intern</p><p>Fine-tuning video-generation models for object insertion.</p></div>
+        </article>
+        <article class="dated-entry">
+          <p class="date">Jun – Oct 2023</p>
+          <div><h3>Bosch Center for Artificial Intelligence</h3><p class="entry-role">AI Research Intern</p><p>A differentiable quad-meshing model using graph neural networks.</p></div>
+        </article>
+        <article class="dated-entry">
+          <p class="date">Aug 2019 – Jan 2021</p>
+          <div><h3>Amazon</h3><p class="entry-role">Machine Learning Engineer</p><p>Alexa Shopping, Israel R&amp;D Center.</p></div>
+        </article>
+        <article class="dated-entry">
+          <p class="date">Feb 2012 – Feb 2018</p>
+          <div><h3>Microsoft</h3><p class="entry-role">Software Engineer</p><p>Business Intelligence, Xbox Recommendations, and HoloLens.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="talks" class="section" aria-labelledby="talks-title">
+      <div class="section-heading"><h2 id="talks-title">Talks</h2></div>
+      <article class="dated-entry talk">
+        <p class="date"><time datetime="2023-01-16">January 16, 2023</time></p>
+        <div><h3>Learning Invariants</h3><p>Israel Computer Vision Day 2022</p><p class="talk-authors">Roy Velich and Ron Kimmel</p><div class="paper-links"><a href="https://youtu.be/A4GJVoGAbWs">Video</a><a href="https://sites.google.com/view/israel-vision-day-2022/home/program">Program</a></div></div>
+      </article>
+      <article class="dated-entry talk">
+        <p class="date">2022</p>
+        <div><h3>Learning Scale Invariant Signatures for Planar Curves</h3><p>Curves and Surfaces · Mini-symposium talk</p><p class="talk-authors">Roy Velich and Ron Kimmel</p><div class="paper-links"><a href="https://cs2022.sciencesconf.org/391383.html">Conference</a><a href="https://arxiv.org/abs/2202.05922">Related paper</a></div></div>
+      </article>
+    </section>
+
+    <section id="education" class="section education" aria-labelledby="education-title">
+      <div class="section-heading"><h2 id="education-title">Education</h2></div>
+      <div class="dated-entry"><p class="date">2023 – Present</p><div><h3>Ph.D. in Computer Science</h3><p>Technion – Israel Institute of Technology</p><p class="education-detail">Advisor: Prof. Ron Kimmel</p></div></div>
+      <div class="dated-entry"><p class="date">2020 – 2023</p><div><h3>M.Sc. in Applied Mathematics</h3><p>Technion – Israel Institute of Technology</p><p class="education-detail">Advisor: Prof. Ron Kimmel</p></div></div>
+      <div class="dated-entry"><p class="date">2018 – 2020</p><div><h3>M.Sc. in Computer Science</h3><p>University of Haifa</p><p class="education-detail">Advisor: Dr. Roi Poranne</p></div></div>
+      <div class="dated-entry"><p class="date">2010 – 2017</p><div><h3>B.Sc. in Computer Science</h3><p>Technion – Israel Institute of Technology</p></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year">2026</span> Roy Velich</p>
+    <a href="#about">Back to top</a>
+  </footer>
+</body>
+</html>
