@@ -6,7 +6,7 @@ A static, responsive website built with HTML, CSS, and a small amount of JavaScr
 
 ## Edit and preview
 
-- `index.html`: biography, publications, experience, talks, and education.
+- `index.html`: biography and publications.
 - `styles.css`: layout, colors, responsive styles, and print styles.
 - `script.js`: active navigation and the optional, motion-aware GTM video preview.
 - `assets/`: portrait, publication illustrations, and CV.
@@ -17,7 +17,7 @@ Push changes to `main` to publish with GitHub Pages. Pages serves the repository
 
 ## Content and media
 
-The biography and experience are based on Roy's CV as updated on December 8, 2026. Publication and talk links point to the original sources. The visual layout was inspired by [Gal Fiebelman's academic website](https://galfiebelman.github.io/) and implemented independently.
+The biography is based on Roy's CV as updated on December 8, 2026. Publication links point to the original sources. The visual layout was inspired by [Gal Fiebelman's academic website](https://galfiebelman.github.io/) and implemented independently.
 
 - Portrait: Roy's public Google Scholar profile.
 - GTM preview: [Generate, Track, Match project page](https://generate-track-match.github.io/).
