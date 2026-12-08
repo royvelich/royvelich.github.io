@@ -4,4 +4,4 @@
 - LinkedIn: `linkedin-in` from [Font Awesome Free 7.3.1](https://github.com/FortAwesome/Font-Awesome), by Fonticons, Inc., licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `FONT-AWESOME-LICENSE.txt`. The original attribution comment and geometry are retained; the fill is LinkedIn blue.
 - Email and CV: simple outline SVGs drawn for this website.
 
-All icons are served locally and are decorative beside accessible text links.
+All icons are served locally. Each icon-only link has an accessible name and a hover title.
